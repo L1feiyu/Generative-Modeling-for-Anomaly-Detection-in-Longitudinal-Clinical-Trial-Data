@@ -1,0 +1,8 @@
+# Historical conditional-model numerical environment (NOT default tutorial pins).
+# Install torch==2.2.0 separately. Use a separate Python 3.10 environment.
+numpy==1.26.4
+pandas==2.3.0
+scipy==1.15.3
+scikit-learn==1.7.0
+joblib==1.5.1
+matplotlib==3.10.3

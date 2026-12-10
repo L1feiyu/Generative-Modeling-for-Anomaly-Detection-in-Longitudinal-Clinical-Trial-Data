@@ -1,0 +1,2 @@
+# Only required by the explicit optional IMDiffusion backend.
+tqdm==4.67.1

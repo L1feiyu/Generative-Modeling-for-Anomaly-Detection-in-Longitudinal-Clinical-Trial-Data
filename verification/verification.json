@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "release_scope": "local publication candidate; no remote created or upload performed",
+  "core_contract_tests": {
+    "test_methods": 6,
+    "built_in_models_exercised": [
+      "hvar",
+      "tdvae",
+      "tabddpm",
+      "ddpm",
+      "mahalanobis",
+      "isolation_forest",
+      "lof"
+    ],
+    "tutorial_environment": "Python 3.10.18, Torch 2.7.1, NumPy 2.2.6, scikit-learn 1.6.1",
+    "reference_environment": "Python 3.10, Torch 2.2.0, NumPy 1.26.4, scikit-learn 1.7.0",
+    "both_passed": true
+  },
+  "optional_diffusion": {
+    "backend_revision": "b6e07685a0d1ae714c4d7d9e6092d6edcc2e250d",
+    "existing_source_byte_parity": true,
+    "fit_calibration_query_target_exclusion_smoke_passed": true,
+    "training_epochs": 1,
+    "sampling_paths": 2,
+    "paper_performance_claim": false
+  },
+  "notebook": {
+    "fresh_kernel_execution": true,
+    "cells": 19,
+    "executed_code_cells": 9,
+    "embedded_png_outputs": 5,
+    "default_models": [
+      "hvar",
+      "tdvae",
+      "tabddpm",
+      "lof"
+    ],
+    "internal_clinical_data_used": false
+  },
+  "archived_synthetic_analysis": {
+    "model_summary_rows_recomputed": 240,
+    "per_replicate_metric_rows": 1260,
+    "all_numeric_checks_passed": true,
+    "other_summary_tables": "copied, not independently recomputed by this script"
+  },
+  "packaging": {
+    "wheel_built_without_network_or_dependency_install": true,
+    "wheel_imported_outside_source_tree": true,
+    "installed_wheel_fit_calibrate_evaluate_passed": true,
+    "tabddpm_license_in_wheel": true,
+    "fresh_platform_install_from_internet_tested": true,
+    "new_dependencies_installed_in_existing_environments": false,
+    "fresh_platform": "macOS arm64 / Python 3.10.18"
+  },
+  "known_boundaries": [
+    "Project code license has not been selected by its owners.",
+    "Optional IMDiffusion source is not redistributed.",
+    "Restricted clinical benchmark is not included.",
+    "Exact retraining of every historical simulation campaign is not automated.",
+    "Tutorial and longer synthetic runs do not certify paper metric reproduction."
+  ],
+  "original_preparation_checks": true,
+  "first_use_audit": "first_use_checks.json"
+}

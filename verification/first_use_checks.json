@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "date": "2026-12-10",
+  "platform": "macOS arm64",
+  "python": "3.10.18",
+  "fresh_venv": true,
+  "pip_check": "passed",
+  "jupyterlab_http_status": 200,
+  "contract_tests_passed": 6,
+  "tutorial_code_cells": 9,
+  "tutorial_embedded_figures": 5,
+  "runs": {
+    "first_use_all_builtin": {
+      "model_count": 7,
+      "mechanism_metric_rows": 35,
+      "png_figures": 4,
+      "pdf_figures": 4
+    },
+    "first_use_diffusion": {
+      "model_count": 1,
+      "mechanism_metric_rows": 5,
+      "png_figures": 4,
+      "pdf_figures": 4
+    },
+    "first_use_lof": {
+      "model_count": 1,
+      "mechanism_metric_rows": 5,
+      "png_figures": 4,
+      "pdf_figures": 4
+    }
+  },
+  "legacy_vae": {
+    "passed": true,
+    "synthetic_records": 32,
+    "features": 11,
+    "optimizer_steps": 3,
+    "purpose": "legacy retrospective VAE software smoke only"
+  },
+  "unverified_platforms": [
+    "Windows",
+    "Linux",
+    "Intel macOS",
+    "Python 3.11"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "description": "Teaching run only: fresh synthetic cohort, reduced budgets, not paper numbers.",
+  "profile": "demo",
+  "data_seed": 42,
+  "dgp": "linear",
+  "sizes": {
+    "train": 512,
+    "validation": 128,
+    "calibration": 199,
+    "test": 256
+  },
+  "models": [
+    "hvar",
+    "tdvae",
+    "tabddpm",
+    "lof"
+  ],
+  "training_seeds": [
+    42
+  ],
+  "injection_seeds": [
+    1001
+  ],
+  "prevalence": 0.05
+}

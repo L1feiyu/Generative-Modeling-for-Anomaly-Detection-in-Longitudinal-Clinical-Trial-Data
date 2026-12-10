@@ -1,0 +1,17 @@
+model,training_seed,scene,coverage,eligible,total
+hvar,42,observed_history,1.0,256,256
+hvar,42,mcar30,1.0,256,256
+hvar,42,drop_week8,1.0,256,256
+hvar,42,missing_targets30,0.35546875,91,256
+tdvae,42,observed_history,1.0,256,256
+tdvae,42,mcar30,1.0,256,256
+tdvae,42,drop_week8,1.0,256,256
+tdvae,42,missing_targets30,0.35546875,91,256
+tabddpm,42,observed_history,1.0,256,256
+tabddpm,42,mcar30,0.00390625,1,256
+tabddpm,42,drop_week8,0.0,0,256
+tabddpm,42,missing_targets30,0.35546875,91,256
+lof,42,observed_history,1.0,256,256
+lof,42,mcar30,1.0,256,256
+lof,42,drop_week8,1.0,256,256
+lof,42,missing_targets30,0.35546875,91,256

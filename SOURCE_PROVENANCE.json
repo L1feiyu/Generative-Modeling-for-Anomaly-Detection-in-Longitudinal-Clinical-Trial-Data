@@ -1,0 +1,225 @@
+{
+  "copied_files": [
+    {
+      "source": "phase1_benchmark_20261205/vendor/tab_ddpm/__init__.py",
+      "destination": "src/longad/vendor/tab_ddpm/__init__.py",
+      "sha256": "77fc78fa6a3e838cd8b34790f238c88901494119d35aa7ba019670eb56fcb39a"
+    },
+    {
+      "source": "phase1_benchmark_20261205/vendor/tab_ddpm/modules.py",
+      "destination": "src/longad/vendor/tab_ddpm/modules.py",
+      "sha256": "c1636d738bad90b571def06ee2b5bcb03e22f7577ab0d2d07ff806fb8b0023b4"
+    },
+    {
+      "source": "phase1_benchmark_20261205/vendor/tab_ddpm/utils.py",
+      "destination": "src/longad/vendor/tab_ddpm/utils.py",
+      "sha256": "722a19ed84a65745472d95d8c563818f0971f8e946ee5b81d4a7a92670c472e1"
+    },
+    {
+      "source": "phase1_benchmark_20261205/vendor/tab_ddpm/gaussian_multinomial_diffsuion.py",
+      "destination": "src/longad/vendor/tab_ddpm/gaussian_multinomial_diffsuion.py",
+      "sha256": "41f290c0c3bb1fbdbf5f0cf90cf29df0995aa058a846f57ed50a3667093d1486"
+    },
+    {
+      "source": "phase1_benchmark_20261205/vendor/tab_ddpm/LICENSE.md",
+      "destination": "src/longad/vendor/tab_ddpm/LICENSE.md",
+      "sha256": "be701b4d15238cf3c2d730ead1b72868a99e397fe872da0e89e07ce50e68ca99"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/src/longad/synthetic.py",
+      "destination": "src/longad/synthetic.py",
+      "sha256": "d003449426f129fd943c733433ad089c87a5fcb52cf5cfe50cef79465c1906ba"
+    },
+    {
+      "source": "phase1_benchmark_20261205/src/baselines.py",
+      "destination": "src/longad/legacy.py",
+      "sha256": "f186e019658912e96f8c060e5dac8319accfe89c21f9a330fc9f361a54af1983"
+    },
+    {
+      "source": "phase3_accepted128_20261206/src/injection.py",
+      "destination": "src/longad/injection.py",
+      "sha256": "7ab05c58027912fc2f779cc8c0b8c114cdcc173ee587dcf807a7cf7df55adf2b"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/scripts/reproduce_tables.py",
+      "destination": "scripts/reproduce_tables.py",
+      "sha256": "66c889ddf6f0c4acdfd579c71e6ea8ace0d5985634a1ec006e29b24fb4498539"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/training_condition_metrics.csv",
+      "destination": "results/synthetic_archive/training_condition_metrics.csv",
+      "sha256": "543acfbc3b861253b8236a36cadf4f8a55afb90f48f36c3e3bb1ec6a8807ff9e"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stream_delay_summary.csv",
+      "destination": "results/synthetic_archive/stream_delay_summary.csv",
+      "sha256": "287a8f326ed2df4468cf1f4ecbc899313a946a2aeb99cedc0cdd20d39af76d71"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/convergence_counts.csv",
+      "destination": "results/synthetic_archive/convergence_counts.csv",
+      "sha256": "8f238a786d5b9e22715d753c85c17d661e54ed1066c573007afe43d794bccf55"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/training.csv",
+      "destination": "results/synthetic_archive/training.csv",
+      "sha256": "9beffdeca28a3da9401bf1e0cf824e2a837295593ac4b8195b62dd729b385a32"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/temporal_trajectory_summary.csv",
+      "destination": "results/synthetic_archive/temporal_trajectory_summary.csv",
+      "sha256": "f2ef2d976a6f46094721f80c1c1a1e9ca88ebba12c65b6a932bc7a81043e3f7f"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/temporal_clean.csv",
+      "destination": "results/synthetic_archive/temporal_clean.csv",
+      "sha256": "6d787b1a3eb0f625d567d9674a3262ed6e59bea3772a6d29fc331aab81bf28da"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stream_metrics.csv",
+      "destination": "results/synthetic_archive/stream_metrics.csv",
+      "sha256": "44c29eab110e9ba14c3e37adfe2a950fe96269bec0b58ca63f61f6c35ca19752"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/temporal_localization.csv",
+      "destination": "results/synthetic_archive/temporal_localization.csv",
+      "sha256": "bbb4105008819c1e3773fee8e18619ced215e83919076eb384a3703325961c65"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stream_delay.csv",
+      "destination": "results/synthetic_archive/stream_delay.csv",
+      "sha256": "564621aad4fb4607a88ad223031c776375f8500f64342d4c57dab24cf2ca7889"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/temporal_clean_summary.csv",
+      "destination": "results/synthetic_archive/temporal_clean_summary.csv",
+      "sha256": "983d2f259ca809c31c317f62645d43d875b8d2bca36d71a4ec7f88d3dde822a1"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stress_clean.csv",
+      "destination": "results/synthetic_archive/stress_clean.csv",
+      "sha256": "9993cd5f43cfbc0bac6e8e2475dc33a2becf99208230460654fc9dd28db3e11c"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stream_summary.csv",
+      "destination": "results/synthetic_archive/stream_summary.csv",
+      "sha256": "9ddbc14004fbacfbb69b8064ff9550721d798220548f950a2edc81a23b6663a3"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/paired_differences.csv",
+      "destination": "results/synthetic_archive/paired_differences.csv",
+      "sha256": "7f17c688e258cd5ef1a79fc987247c5395bcf87c0f711cc2bc41dfd99677189e"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/model_clean.csv",
+      "destination": "results/synthetic_archive/model_clean.csv",
+      "sha256": "04c9da28dc6ec3fdd56506652c9fd73861a9730735c4c097efabcba83395e92b"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/paired_summary.csv",
+      "destination": "results/synthetic_archive/paired_summary.csv",
+      "sha256": "56a1fc8fb6423f63a107128c6f97a62368017dd3d11a5db5cb54f034a5d2b223"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/training_condition_summary.csv",
+      "destination": "results/synthetic_archive/training_condition_summary.csv",
+      "sha256": "cdd7099bccbfbb22b79bc87536f0fece14ba4388d86a62f8135a550c5dc23b7e"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/diffusion_stability.csv",
+      "destination": "results/synthetic_archive/diffusion_stability.csv",
+      "sha256": "f67cb51b4be23505eaabdabc8f5fc4969fa9fa59c026d9696ec60094e554f54d"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/model_clean_summary.csv",
+      "destination": "results/synthetic_archive/model_clean_summary.csv",
+      "sha256": "1914e5e42fc69954ec24b65378442f0f77d18339516bd1174042619eb9d3aded"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stress_localization.csv",
+      "destination": "results/synthetic_archive/stress_localization.csv",
+      "sha256": "1213da82190ded9d79bd695073e6c369f268c71c0bdf1a0bcbdca5b93a4fa846"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/training_condition_clean.csv",
+      "destination": "results/synthetic_archive/training_condition_clean.csv",
+      "sha256": "d563e080c17ce86a55c9b210f832bb4baf0bcc9ee18ee9fbfae2a1f8265c14be"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stress_summary.csv",
+      "destination": "results/synthetic_archive/stress_summary.csv",
+      "sha256": "106d94e4429208abea28080c092694ea183f4f813ee7ee9385d0dde67f9a7f93"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/training_condition_clean_summary.csv",
+      "destination": "results/synthetic_archive/training_condition_clean_summary.csv",
+      "sha256": "a2585a29aeeda32837990ac8f6bf2c369a6cbdcb6225d8b35778665f2f45070a"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stress_clean_summary.csv",
+      "destination": "results/synthetic_archive/stress_clean_summary.csv",
+      "sha256": "06a53d79d429e5930aaa2386dc42906d12b8e4048929bc064a01e73f41af5884"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stress_localization_summary.csv",
+      "destination": "results/synthetic_archive/stress_localization_summary.csv",
+      "sha256": "1c329aa45e7afe0cd2c4a4b2e4bea2fe78730a802499ea3977f2ae2b7d0e2147"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/model_summary.csv",
+      "destination": "results/synthetic_archive/model_summary.csv",
+      "sha256": "84635bd4bef3935abf7571718b7ad1f1205cea2d5e37aceeca89d171426a512d"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/calibration_summary.csv",
+      "destination": "results/synthetic_archive/calibration_summary.csv",
+      "sha256": "4c2b739a5937f404a8b293cf7800e5345676bc5a95bb5d07cb376a58bd0625dd"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/temporal_trajectory.csv",
+      "destination": "results/synthetic_archive/temporal_trajectory.csv",
+      "sha256": "ea8609eb7b9d1ced9ff70653d78176e5b34a6fc51c833fdddb22ea131f1cd384"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/temporal_visits_summary.csv",
+      "destination": "results/synthetic_archive/temporal_visits_summary.csv",
+      "sha256": "1da58fc3630ef8cd2f16e7cc5ee283d269ab16fe5367e43fafe4763262fec299"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/model_metrics.csv",
+      "destination": "results/synthetic_archive/model_metrics.csv",
+      "sha256": "cd6224d4ea48e45be2e37d9372a5cc5a388047402c62098fb8ac3ec8447df531"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/calibration_sizes.csv",
+      "destination": "results/synthetic_archive/calibration_sizes.csv",
+      "sha256": "b718cc7d2ee4c9f4a1809f2f507981090b8ca0cc4c548a2fafff0af898e42cb0"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/temporal_localization_summary.csv",
+      "destination": "results/synthetic_archive/temporal_localization_summary.csv",
+      "sha256": "62861a158d2d80ddca9f701fd78d56ab5970118832a2278ef48601abaa8db05e"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/paired_mechanism_average_summary.csv",
+      "destination": "results/synthetic_archive/paired_mechanism_average_summary.csv",
+      "sha256": "4c548dd95a1239813f20c68a9acdd5e2a6f866ce7342645d4dae66ff5b684517"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/temporal_visits.csv",
+      "destination": "results/synthetic_archive/temporal_visits.csv",
+      "sha256": "a5a4f4f0d676b2b7b0052e30f737cfbb36b955ca578ecf48de1e985da41a81f5"
+    },
+    {
+      "source": "paper_revision_20261209/experiment_package/results/synthetic/stress_metrics.csv",
+      "destination": "results/synthetic_archive/stress_metrics.csv",
+      "sha256": "5d9b08675d136a3a0009ed2a78d8cfbd60e82ab22b8996458c07ef652f00b878"
+    }
+  ],
+  "adaptations": {
+    "core.py": "Existing HVar and conditional-target adapter; replace historical file paths with explicit optional backend loader.",
+    "sampling.py": "Existing fixed antithetic sampler; relative imports only.",
+    "models.py": "Existing added TD-VAE/TabDDPM implementation; package-relative vendor imports.",
+    "api.py": "New portable orchestration of existing models; no new model architecture."
+  }
+}

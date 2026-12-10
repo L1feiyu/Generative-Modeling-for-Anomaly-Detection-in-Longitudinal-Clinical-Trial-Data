@@ -1,0 +1,8 @@
+# Tested tutorial-kernel numerical versions; Python 3.10.
+# Install torch separately for your platform, as explained in docs/INSTALL.md.
+numpy==2.2.6
+pandas==2.3.0
+scipy==1.15.3
+scikit-learn==1.6.1
+joblib==1.5.1
+matplotlib==3.10.3

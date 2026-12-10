@@ -1,0 +1,5 @@
+# These versions were available in the notebook execution environment.
+nbformat==5.9.2
+nbclient==0.8.0
+ipykernel==6.29.5
+jupyterlab==4.0.11
