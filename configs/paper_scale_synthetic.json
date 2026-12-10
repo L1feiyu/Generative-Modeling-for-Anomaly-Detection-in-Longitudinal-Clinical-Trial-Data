@@ -1,0 +1,34 @@
+{
+  "description": "Paper-scale model budgets on NEW synthetic data. Does not recreate restricted clinical data or the archived paper simulation design.",
+  "profile": "paper",
+  "data_seed": 42,
+  "dgp": "linear",
+  "sizes": {
+    "train": 1024,
+    "validation": 192,
+    "calibration": 399,
+    "test": 512
+  },
+  "models": [
+    "hvar",
+    "tdvae",
+    "tabddpm",
+    "ddpm",
+    "mahalanobis",
+    "isolation_forest",
+    "lof"
+  ],
+  "training_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "injection_seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "prevalence": 0.05
+}

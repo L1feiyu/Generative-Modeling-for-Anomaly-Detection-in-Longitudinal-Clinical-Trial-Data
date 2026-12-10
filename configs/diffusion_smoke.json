@@ -1,0 +1,28 @@
+{
+  "description": "Optional-backend smoke test; 2 epochs and 8 paths, NOT paper-performance evidence.",
+  "profile": "demo",
+  "data_seed": 42,
+  "dgp": "linear",
+  "sizes": {
+    "train": 32,
+    "validation": 16,
+    "calibration": 39,
+    "test": 24
+  },
+  "models": [
+    "diffusion"
+  ],
+  "training_seeds": [
+    42
+  ],
+  "injection_seeds": [
+    1001
+  ],
+  "prevalence": 0.05,
+  "model_settings": {
+    "diffusion": {
+      "budget": 2,
+      "draws": 8
+    }
+  }
+}

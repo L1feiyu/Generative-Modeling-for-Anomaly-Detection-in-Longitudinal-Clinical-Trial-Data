@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and the model references when using this research code."
+title: "Longitudinal anomaly detection: reproducible experimental materials"
+type: software
+version: 0.2.1
+date-released: 2026-12-10
+authors:
+  - family-names: Wu
+    given-names: Yaqi
+  - family-names: Zhao
+    given-names: Yuxi
+  - family-names: Gamalo
+    given-names: Margaret
+abstract: "Synthetic tutorials and existing model interfaces accompanying a generative longitudinal anomaly detection study. Local release candidate; no public DOI or repository URL has been assigned."
