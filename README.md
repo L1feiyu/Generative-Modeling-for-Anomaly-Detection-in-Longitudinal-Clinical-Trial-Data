@@ -20,7 +20,6 @@ The main methodological focus is using generative models to construct an individ
 | Understand the required input format | [Data contract](docs/DATA.md) |
 | Check what can actually be reproduced | [Reproducibility scope](docs/REPRODUCIBILITY.md) |
 | Review installation and execution checks | [First-use audit](verification/FIRST_USE_AUDIT.md) |
-| Read the Chinese introduction | [中文说明](README.zh-CN.md) |
 
 ## 1. Download the repository
 
@@ -423,7 +422,7 @@ LICENSE_STATUS.md            Scope and third-party licensing notes
 THIRD_PARTY.md               Third-party provenance and notices
 CITATION.cff                 Software citation metadata
 references.bib               Research bibliography
-RELEASE_MANIFEST.json        Original audited release file manifest
+RELEASE_MANIFEST.json        File manifest for this distribution
 ```
 
 ## 11. Verification and known limits
@@ -446,7 +445,7 @@ These checks establish software operation, not clinical effectiveness, universal
 
 See the [first-use audit](verification/FIRST_USE_AUDIT.md) for details.
 
-`RELEASE_MANIFEST.json` records the original audited distribution. Later GitHub edits, additions, or omitted files can make the strict manifest check fail. That check is separate from installation, model tests, and notebook execution.
+`RELEASE_MANIFEST.json` records the selected files in this distribution. It was refreshed after the English-only documentation and licensing review. Later edits can make the strict manifest check fail; regenerate it only after reviewing the changed files. This check is separate from installation, model tests, and notebook execution.
 
 ## 12. Troubleshooting
 

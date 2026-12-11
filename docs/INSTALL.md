@@ -126,7 +126,7 @@ PowerShell environment setting:
 $env:LONGAD_IMDIFFUSION = (Resolve-Path external/IMDiffusion).Path
 ```
 
-The fetch command contacts only the public source repository; no study data are sent. `external/` is Git-ignored and excluded from the release archive. Runtime loading checks SHA-256 of both files and fails rather than substituting a different model. The model keeps four layers, 64 channels, eight heads, 50 steps, and beta_end=0.5 even in the smoke test; only training and sampling budgets are smaller.
+The fetch command contacts only the public source repository; no study data are sent. `external/` is excluded from the release archive by the packaging allowlist. This repository currently has no `.gitignore`, so do not stage or upload that directory; exclusion from Git is not automatic. Runtime loading checks SHA-256 of both files and fails rather than substituting a different model. The model keeps four layers, 64 channels, eight heads, 50 steps, and beta_end=0.5 even in the smoke test; only training and sampling budgets are smaller.
 
 ## Troubleshooting
 

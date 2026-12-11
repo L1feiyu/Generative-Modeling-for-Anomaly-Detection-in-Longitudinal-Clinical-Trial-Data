@@ -1,26 +1,40 @@
-# Publishing this prepared repository
+# Maintaining the public repository
 
-This folder is a prepared local candidate; no remote was created or pushed. The ZIP and repository contain only the explicit release manifest, not the surrounding clinical project.
+The repository is published at:
+https://github.com/L1feiyu/Generative-Modeling-for-Anomaly-Detection-in-Longitudinal-Clinical-Trial-Data
 
-Before public publication, the project owners need to select a license for their contributions and resolve any institutional authorship/release requirements. No speculative license has been assigned. The optional unlicensed backend must stay external.
+Original project code and accompanying documentation use the MIT License. Preserve all third-party notices. The optional IMDiffusion backend remains external and is not covered by the project's MIT license.
 
-Validation commands:
+## Before an update
+
+Review the changed files and keep all documentation in English. Preserve the distinction between synthetic demonstrations, archived synthetic analysis, and the undistributed clinical benchmark.
+
+Do not upload clinical inputs, private weights, patient-level results, reserved validation data, credentials, local environments, downloaded optional source, or Python caches.
+
+The owner has chosen not to include `.gitignore` or GitHub Actions configuration for now. Neither is required to run the tutorial. File exclusion is therefore manual, and no automatic hosted test execution is implied. Do not use an unrestricted `git add .`.
+
+## Validation
+
+After documentation-only changes, check links and the publication file list. When implementation or dependencies change, run appropriate checks in the installed environment:
 
 ```bash
+python -m pip check
 python -m unittest discover -s tests -v
 python scripts/reproduce_tables.py --output outputs/release_tables_001
 python scripts/execute_tutorial.py --output outputs/release_notebook.ipynb --kernel longad
+```
+
+Use unused output paths. Optional diffusion needs its separately documented setup.
+
+## Update the file manifest
+
+After reviewing the intended publication files:
+
+```bash
+python scripts/check_release.py --write-manifest
 python scripts/check_release.py
 ```
 
-When the owner is ready to publish, create an empty repository in their own GitHub account and use its actual URL (do not copy a fabricated example URL). From this folder:
+The checker uses an allowlist and validates the selected files and notebook outputs. It does not establish permission to publish arbitrary newly added data, and it is not a complete scanner of all files already tracked by Git. Review the actual repository tree separately for unwanted files.
 
-```bash
-git status --short
-git add README.md README.zh-CN.md pyproject.toml requirements*.txt .gitignore .github configs docs notebooks src scripts tests results figures verification SOURCE_PROVENANCE.json THIRD_PARTY.md LICENSE_STATUS.md CITATION.cff references.bib RELEASE_MANIFEST.json
-git diff --cached --stat
-```
-
-Inspect the staged files, commit with your own author identity, add the actual remote, and push. No command here stages `outputs/`, `external/`, clinical inputs, checkpoints, or the parent research project. If working from the ZIP rather than the prepared local Git directory, first run `git init -b main`.
-
-`check_release.py` checks the explicit package boundary and notebook outputs, and verifies the release manifest. It cannot establish that newly added arbitrary data have publication authorization. After authorized edits, regenerate the manifest using `python scripts/check_release.py --write-manifest` and inspect the file list before committing.
+The current manifest includes LICENSE. Historical audit records describe the environments and checks performed at the time; documentation updates do not imply that the scientific experiments were rerun.

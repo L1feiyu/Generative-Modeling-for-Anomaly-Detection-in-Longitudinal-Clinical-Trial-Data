@@ -3,7 +3,7 @@ from pathlib import Path
 import argparse,json,hashlib,re
 ROOT=Path(__file__).resolve().parents[1]
 FOLDERS={'src','configs','docs','scripts','tests','results','figures','notebooks','verification','.github'}
-FILES={'README.md','README.zh-CN.md','pyproject.toml','requirements.txt','requirements-notebook.txt','requirements-reference.txt','requirements-diffusion.txt','.gitignore','SOURCE_PROVENANCE.json','THIRD_PARTY.md','LICENSE_STATUS.md','CITATION.cff','references.bib'}
+FILES={'README.md','LICENSE','pyproject.toml','requirements.txt','requirements-notebook.txt','requirements-reference.txt','requirements-diffusion.txt','.gitignore','SOURCE_PROVENANCE.json','THIRD_PARTY.md','LICENSE_STATUS.md','CITATION.cff','references.bib'}
 DISALLOWED={'.pt','.pth','.pkl','.pickle','.joblib','.npz','.npy','.pem','.key'}
 def selected():
     out=[]

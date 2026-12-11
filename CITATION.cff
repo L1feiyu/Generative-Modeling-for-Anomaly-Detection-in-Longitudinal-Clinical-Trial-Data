@@ -11,4 +11,6 @@ authors:
     given-names: Yuxi
   - family-names: Gamalo
     given-names: Margaret
-abstract: "Synthetic tutorials and existing model interfaces accompanying a generative longitudinal anomaly detection study. Local release candidate; no public DOI or repository URL has been assigned."
+repository-code: "https://github.com/L1feiyu/Generative-Modeling-for-Anomaly-Detection-in-Longitudinal-Clinical-Trial-Data"
+license: MIT
+abstract: "Synthetic tutorials and existing model interfaces accompanying a generative longitudinal anomaly detection study. Includes documented installation, calibration, evaluation, and plotting workflows."
